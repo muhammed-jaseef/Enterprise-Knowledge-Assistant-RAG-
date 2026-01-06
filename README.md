@@ -1,22 +1,23 @@
 # 📚 Conversational Retrieval-Augmented Generation (RAG) System
 
 ## 🚀 Project Overview
-This project implements a **Conversational Retrieval-Augmented Generation (RAG)** system enhanced with **conversation memory**.  
-The application retrieves relevant documents from a knowledge base and combines them with past conversation context to generate **accurate, coherent, and context-aware responses** using a Large Language Model (LLM).
+This project builds a **Conversational Retrieval-Augmented Generation (RAG)** system on top of an **Employee Agreement PDF**.  
+The system allows users to ask natural language questions about the agreement (policies, clauses, benefits, restrictions, etc.) and receive **accurate, context-aware answers** grounded in the document.
+
+The application combines **document retrieval**, **LLM-based generation**, and **conversation memory** to support **multi-turn, chat-like interactions**.
 
 ---
 
-## 🧠 Why RAG with Memory?
-While traditional LLMs rely solely on their internal knowledge, **RAG grounds responses in external data**, and **memory enables multi-turn conversations**.
+## 🧠 Problem Statement
+Employee agreements are typically long and complex, making it difficult for employees to quickly find answers to specific questions.
 
-### Without Memory
-- Each query is handled independently
+### Challenges:
+- Manual search is time-consuming
+- Important clauses are easy to miss
 - Follow-up questions lose context
 
-### With Memory
-- Maintains conversation history
-- Enables contextual follow-up queries
-- Provides a chat-like user experience
+### Solution:
+A **Conversational RAG system** that retrieves relevant sections from the agreement and answers user queries with full conversational context.
 
 ---
 
@@ -60,13 +61,12 @@ The second question is answered with awareness of the first.
 
 ## 🛠️ Tech Stack
 - **Language:** Python  
-- **LLM:** OpenAI / HuggingFace  
+- **LLM:** Google Gemini/ Groq/ HuggingFace  
 - **Framework:** LangChain  
-- **Embeddings:** OpenAI / Sentence Transformers  
+- **Embeddings:** HuggingFaceEmbeddings (Sentence Transformers)  
 - **Vector Database:** FAISS / Chroma  
 - **Memory:** LangChain Conversation Memory  
 - **Environment:** Google Colab / Jupyter Notebook  
 
 ---
 
-## 📂 Project Structure
